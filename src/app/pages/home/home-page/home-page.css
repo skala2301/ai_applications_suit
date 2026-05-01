@@ -1,0 +1,23 @@
+.home-container {
+  max-width: 600px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.home-container h1 {
+  font-size: 2rem;
+  color: #111827;
+  margin-bottom: 1rem;
+}
+
+.home-container .intro {
+  font-size: 1.125rem;
+  color: #4b5563;
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+}
+
+.home-container .subtitle {
+  color: #6b7280;
+  font-style: italic;
+}

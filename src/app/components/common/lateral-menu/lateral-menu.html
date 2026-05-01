@@ -1,0 +1,8 @@
+<nav class="lateral-menu">
+  @for (option of options(); track option.link) {
+    <app-option
+      [option]="option"
+      (click)="selectOption(option.link)"
+    />
+  }
+</nav>

@@ -1,0 +1,9 @@
+<a 
+  [routerLink]="option().link" 
+  routerLinkActive="selected" 
+  class="option-link" 
+  [style]="option().style"
+  [routerLinkActiveOptions]="{exact: true}"
+  >
+  {{ option().label }}
+</a>
