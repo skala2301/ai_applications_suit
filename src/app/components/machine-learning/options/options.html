@@ -1,0 +1,9 @@
+<div class="ml-options">
+  <label for="ml-option-select">Select Option</label>
+  <select id="ml-option-select" (change)="onOptionChange($event)">
+    <option value="">-- Select --</option>
+    @for (option of options; track option.name) {
+      <option [value]="option.name">{{ option.label }}</option>
+    }
+  </select>
+</div>

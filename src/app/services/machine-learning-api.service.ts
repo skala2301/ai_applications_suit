@@ -16,7 +16,7 @@ export interface LinearRegressionOptions {
 })
 export class MachineLearningAPIService {
   private readonly http = inject(HttpClient);
-  private readonly baseUrl = 'http://127.0.0.1:3333';
+  private readonly baseUrl = 'http://localhost:3333';
 
   createLinearRegressionModel(file: File, options?: LinearRegressionOptions): Observable<LinearRegressionResponse> {
     const formData = this.buildFormData(file, options);
