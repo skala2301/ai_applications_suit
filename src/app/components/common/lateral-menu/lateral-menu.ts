@@ -9,6 +9,8 @@ import { OptionComponent } from '../option/option';
   styleUrl: './lateral-menu.css'
 })
 export class LateralMenuComponent {
+  isOpen = false;
+
   private defaultOptions: Option[] = [
     { link: '/', label: 'Home', selected: true },
     { link: '/dashboard', label: 'Dashboard', selected: false }
@@ -23,5 +25,12 @@ export class LateralMenuComponent {
         selected: opt.link === link
       }))
     );
+    if (window.innerWidth < 1024) {
+      this.isOpen = false;
+    }
+  }
+
+  toggleMenu() {
+    this.isOpen = !this.isOpen;
   }
 }

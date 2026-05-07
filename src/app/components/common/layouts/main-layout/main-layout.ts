@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, viewChild } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
 import { LateralMenuComponent } from '../../lateral-menu/lateral-menu';
 
@@ -8,4 +8,10 @@ import { LateralMenuComponent } from '../../lateral-menu/lateral-menu';
   templateUrl: './main-layout.html',
   styleUrl: './main-layout.css'
 })
-export class MainLayoutComponent {}
+export class MainLayoutComponent {
+  lateralMenu = viewChild(LateralMenuComponent);
+
+  toggleMenu() {
+    this.lateralMenu()?.toggleMenu();
+  }
+}

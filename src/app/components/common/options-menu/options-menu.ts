@@ -13,7 +13,6 @@ import { Direction } from '../../../interfaces/direction';
 })
 export class OptionsMenuComponent {
   private mlService = inject(MachineLearningAPIService);
-
   readonly Direction = Direction;
   isOpen = signal(false);
   selectedOption = signal<MLOption | null>(null);

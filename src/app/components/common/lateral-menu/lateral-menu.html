@@ -1,4 +1,5 @@
-<nav class="lateral-menu">
+<nav class="lateral-menu" [class.open]="isOpen">
+  <div class="nav-logo">AI Suit</div>
   @for (option of options(); track option.link) {
     <app-option
       [option]="option"

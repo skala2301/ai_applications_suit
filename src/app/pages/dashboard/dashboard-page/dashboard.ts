@@ -1,5 +1,6 @@
-import { Component } from '@angular/core';
+import { Component, inject } from '@angular/core';
 import { OptionsMenuComponent } from '../../../components/common/options-menu/options-menu';
+import { MachineLearningAPIService } from '../../../services/machine-learning-api.service';
 
 @Component({
   selector: 'app-dashboard',
@@ -8,4 +9,6 @@ import { OptionsMenuComponent } from '../../../components/common/options-menu/op
   templateUrl: './dashboard.html',
   styleUrl: './dashboard.css'
 })
-export class DashboardPage {}
+export class DashboardPage {
+  //private mlService = inject(MachineLearningAPIService);
+}
