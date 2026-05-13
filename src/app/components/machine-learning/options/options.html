@@ -2,8 +2,14 @@
   <label for="ml-option-select">Select Option</label>
   <select id="ml-option-select" class="form-select" (change)="onOptionChange($event)">
     <option value="">-- Select --</option>
-    @for (option of options; track option.name) {
-      <option [value]="option.name">{{ option.label }}</option>
+    @if (stringOptions(); as data) {
+      @for (option of data; track option.name) {
+        <option [value]="option.name">{{ option.label }}</option>
+      }
+    } @else if (numOptions(); as data) {
+      @for (option of data; track option.value) {
+        <option [value]="option.value">{{ option.label }}</option>
+      }
     }
   </select>
 </div>
