@@ -1,3 +1,5 @@
+import { Direction } from '@interfaces/direction';
+
 export interface ModelLRDataSet {
   features: number[];
   label: number;
@@ -14,4 +16,11 @@ export interface LinearRegressionResponse {
   label_name: string;
   bias: number;
   weight: number;
+}
+
+export interface LinearRegressionOptions {
+  direction?: Direction;
+  labelIndex?: number;
+  featureIndex?: number;
+  initialIndex?: number;
 }

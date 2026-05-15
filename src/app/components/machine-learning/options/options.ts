@@ -1,6 +1,6 @@
 import { Component, computed, input, output, Signal, signal } from '@angular/core';
 import { FormsModule } from '@angular/forms';
-import { DropDownOption, DropDownData, DropDownNumData, DropDownOptionList } from '../../../interfaces/option';
+import { DropDownOption, DropDownData, DropDownNumData, DropDownOptionList } from '@interfaces/option';
 
 @Component({
   selector: 'app-drop-down-options',

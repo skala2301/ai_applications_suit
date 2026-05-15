@@ -1,6 +1,6 @@
 import { Component, signal } from '@angular/core';
-import { Option } from '../../../interfaces/option';
-import { OptionComponent } from '../option/option';
+import { Option } from '@interfaces/option';
+import { OptionComponent } from '@components/common/option/option';
 
 @Component({
   selector: 'app-lateral-menu',

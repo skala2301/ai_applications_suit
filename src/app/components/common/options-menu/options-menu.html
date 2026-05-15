@@ -27,18 +27,12 @@
           <div class="form-row">
             <div class="form-group">
               <label for="label-index">Label Index</label>
-              <select id="label-index" class="form-select" >
-                <option [value]="0">0</option>
-                <option [value]="1">1</option>
-              </select>
+              <app-drop-down-options [options]="labelIndexOptions" (optionChange)="onOptionSelected($event)" />
             </div>
 
             <div class="form-group">
               <label for="feature-index">Feature Index</label>
-              <select id="feature-index" class="form-select" >
-                <option [value]="0">0</option>
-                <option [value]="1">1</option>
-              </select>
+              <app-drop-down-options [options]="featureIndexOptions" (optionChange)="onOptionSelected($event)" />
             </div>
           </div>
         </div>

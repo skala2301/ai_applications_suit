@@ -1,6 +1,6 @@
 import { Component, input } from '@angular/core';
 import { RouterLink, RouterLinkActive } from '@angular/router';
-import { Option } from '../../../interfaces/option';
+import { Option } from '@interfaces/option';
 
 @Component({
   selector: 'app-option',

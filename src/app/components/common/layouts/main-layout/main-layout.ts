@@ -1,6 +1,6 @@
 import { Component, viewChild } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
-import { LateralMenuComponent } from '../../lateral-menu/lateral-menu';
+import { LateralMenuComponent } from '@components/common/lateral-menu/lateral-menu';
 
 @Component({
   selector: 'app-main-layout',

@@ -1,15 +1,9 @@
 import { Injectable, inject } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
 import { Observable } from 'rxjs';
-import { Direction } from '../interfaces/direction';
-import { LinearRegressionResponse, LinearRegressionDataResponse } from '../interfaces/linear-regression.model';
+import { LinearRegressionResponse, LinearRegressionDataResponse, LinearRegressionOptions } from '@interfaces/linear-regression.model';
 
-export interface LinearRegressionOptions {
-  direction?: Direction;
-  labelIndex?: number;
-  featureIndex?: number;
-  initialIndex?: number;
-}
+
 
 @Injectable({
   providedIn: 'root'
