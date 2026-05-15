@@ -2,11 +2,9 @@
   <div class="dashboard-canvas">
     <h1 class="canvas-heading">Dashboard</h1>
     <p class="canvas-subtitle">Machine Learning Canvas Area</p>
-  </div>
-  <div>
-    <canvas #myCanvas>
-
-    </canvas>
+    <div class="canvas-content">
+      <canvas #myCanvas></canvas>
+    </div>
   </div>
   <app-options-menu (options)="onSubmit($event)"/>
 </div>
